@@ -1,0 +1,5 @@
+gezgin:
+  ros__parameters:
+    noktalar_x: [0.5, 1.45, 1.45, 2.55, 2.55]
+    noktalar_y: [0.0, 0.0, 1.0, 1.0, 0.0]
+    noktalar_yaw: [0.0, 1.57, 0.0, -1.57, 3.14]
