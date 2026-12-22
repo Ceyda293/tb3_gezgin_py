@@ -42,4 +42,5 @@ ros2 run tb3_gezgin_py gezgin --ros-args --params-file ~/turtlebot3_ws/src/tb3_g
 - `maps/map.pgm` ve `maps/map.yaml`: SLAM ile çıkarılan harita dosyaları.
 
 ## 5. RViz2 Ekran Görüntüsü
-[rviz2_ekran_goruntusu.png]
+<img src="rviz2_ekran_goruntusu.png" width="700">
+
